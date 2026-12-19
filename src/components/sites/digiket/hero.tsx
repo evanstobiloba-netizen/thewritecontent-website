@@ -37,24 +37,24 @@ export function Hero() {
     <section className="relative isolate overflow-hidden bg-[#F7F8FC] pt-[84px]">
       {/* Background */}
       <div className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute left-1/2 top-[-140px] h-[620px] w-[min(1100px,140vw)] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(7,39,163,0.16)_0%,rgba(16,38,157,0.08)_32%,transparent_72%)] blur-2xl" />
-        <div className="absolute -left-20 bottom-[10%] h-72 w-72 rounded-full bg-[#0727A3]/10 blur-[100px]" />
-        <div className="absolute -right-16 top-[18%] h-80 w-80 rounded-full bg-[#10269D]/10 blur-[110px]" />
-        <div className="absolute inset-0 opacity-[0.55] [background-image:linear-gradient(to_right,rgba(7,39,163,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(7,39,163,0.06)_1px,transparent_1px)] [background-size:96px_96px] [mask-image:radial-gradient(ellipse_70%_70%_at_50%_35%,black_30%,transparent_100%)]" />
+        <div className="hero-blob-a absolute left-1/2 top-[-140px] h-[620px] w-[min(1100px,140vw)] -translate-x-1/2 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(7,39,163,0.16)_0%,rgba(16,38,157,0.08)_32%,transparent_72%)] blur-2xl" />
+        <div className="hero-blob-b absolute -left-20 bottom-[10%] h-72 w-72 rounded-full bg-[#0727A3]/10 blur-[100px]" />
+        <div className="hero-blob-c absolute -right-16 top-[18%] h-80 w-80 rounded-full bg-[#10269D]/10 blur-[110px]" />
+        <div className="hero-grid-pan absolute inset-0 opacity-[0.55] [background-image:linear-gradient(to_right,rgba(7,39,163,0.06)_1px,transparent_1px),linear-gradient(to_bottom,rgba(7,39,163,0.06)_1px,transparent_1px)] [background-size:96px_96px] [mask-image:radial-gradient(ellipse_70%_70%_at_50%_35%,black_30%,transparent_100%)]" />
 
         {/* Confetti */}
-        <span className="absolute left-[8%] top-[18%] h-3 w-3 rotate-12 rounded-[2px] bg-[#0727A3]/70" />
-        <span className="absolute left-[14%] top-[34%] h-2.5 w-2.5 rounded-full bg-[#9FB0FF]" />
-        <span className="absolute left-[22%] top-[14%] h-4 w-1.5 rotate-[25deg] rounded-full bg-[#FF8FB1]" />
-        <span className="absolute left-[28%] top-[68%] h-3 w-3 rotate-45 rounded-[2px] bg-[#F7C66A]" />
-        <span className="absolute left-[6%] top-[62%] h-2 w-6 -rotate-12 rounded-full bg-[#7ED9A4]/80" />
-        <span className="absolute right-[10%] top-[16%] h-3 w-3 rounded-full bg-[#F7C66A]" />
-        <span className="absolute right-[16%] top-[30%] h-4 w-1.5 -rotate-[20deg] rounded-full bg-[#FF8FB1]" />
-        <span className="absolute right-[24%] top-[12%] h-2.5 w-2.5 rotate-12 rounded-[2px] bg-[#0727A3]/60" />
-        <span className="absolute right-[8%] top-[58%] h-3 w-3 rotate-45 rounded-[2px] bg-[#9FB0FF]" />
-        <span className="absolute right-[20%] top-[66%] h-2 w-6 rotate-12 rounded-full bg-[#7ED9A4]/80" />
-        <span className="absolute left-[46%] top-[12%] h-2.5 w-2.5 rounded-full bg-[#FF8FB1]/80" />
-        <span className="absolute left-[52%] top-[74%] h-3 w-1.5 rotate-[18deg] rounded-full bg-[#0727A3]/50" />
+        <span className="hero-confetti absolute left-[8%] top-[18%] h-3 w-3 rotate-12 rounded-[2px] bg-[#0727A3]/70" style={{ animationDuration: "7s", animationDelay: "0s" }} />
+        <span className="hero-confetti-alt absolute left-[14%] top-[34%] h-2.5 w-2.5 rounded-full bg-[#9FB0FF]" style={{ animationDuration: "8.5s", animationDelay: "-1.2s" }} />
+        <span className="hero-confetti absolute left-[22%] top-[14%] h-4 w-1.5 rotate-[25deg] rounded-full bg-[#FF8FB1]" style={{ animationDuration: "6.5s", animationDelay: "-2.4s" }} />
+        <span className="hero-confetti-alt absolute left-[28%] top-[68%] h-3 w-3 rotate-45 rounded-[2px] bg-[#F7C66A]" style={{ animationDuration: "9s", animationDelay: "-0.8s" }} />
+        <span className="hero-confetti absolute left-[6%] top-[62%] h-2 w-6 -rotate-12 rounded-full bg-[#7ED9A4]/80" style={{ animationDuration: "7.5s", animationDelay: "-3.1s" }} />
+        <span className="hero-confetti-alt absolute right-[10%] top-[16%] h-3 w-3 rounded-full bg-[#F7C66A]" style={{ animationDuration: "8s", animationDelay: "-1.8s" }} />
+        <span className="hero-confetti absolute right-[16%] top-[30%] h-4 w-1.5 -rotate-[20deg] rounded-full bg-[#FF8FB1]" style={{ animationDuration: "7.2s", animationDelay: "-2.9s" }} />
+        <span className="hero-confetti-alt absolute right-[24%] top-[12%] h-2.5 w-2.5 rotate-12 rounded-[2px] bg-[#0727A3]/60" style={{ animationDuration: "6.8s", animationDelay: "-0.5s" }} />
+        <span className="hero-confetti absolute right-[8%] top-[58%] h-3 w-3 rotate-45 rounded-[2px] bg-[#9FB0FF]" style={{ animationDuration: "8.8s", animationDelay: "-3.6s" }} />
+        <span className="hero-confetti-alt absolute right-[20%] top-[66%] h-2 w-6 rotate-12 rounded-full bg-[#7ED9A4]/80" style={{ animationDuration: "7.8s", animationDelay: "-1.5s" }} />
+        <span className="hero-confetti absolute left-[46%] top-[12%] h-2.5 w-2.5 rounded-full bg-[#FF8FB1]/80" style={{ animationDuration: "9.5s", animationDelay: "-2.2s" }} />
+        <span className="hero-confetti-alt absolute left-[52%] top-[74%] h-3 w-1.5 rotate-[18deg] rounded-full bg-[#0727A3]/50" style={{ animationDuration: "7.4s", animationDelay: "-4s" }} />
 
         {/* Floating social icons */}
         <div className="absolute left-[4%] top-[24%] hidden rotate-[-10deg] rounded-2xl border border-white/80 bg-white/90 p-3 shadow-[0_14px_30px_rgba(13,13,18,0.10)] backdrop-blur-sm sm:block animate-float-slow">
@@ -74,12 +74,12 @@ export function Hero() {
         </div>
 
         {/* Floating cards */}
-        <div className="absolute left-[3%] top-[42%] hidden w-[190px] rotate-[-8deg] rounded-2xl border border-[#0727A3]/10 bg-white/90 p-4 shadow-[0_18px_40px_rgba(13,13,18,0.10)] backdrop-blur-sm xl:block">
+        <div className="hero-float-card absolute left-[3%] top-[42%] hidden w-[190px] rotate-[-8deg] rounded-2xl border border-[#0727A3]/10 bg-white/90 p-4 shadow-[0_18px_40px_rgba(13,13,18,0.10)] backdrop-blur-sm xl:block" style={{ animationDuration: "8s", animationDelay: "-0.6s" }}>
           <p className="font-[family-name:var(--font-poppins)] text-[10px] font-semibold uppercase tracking-[0.14em] text-[#0727A3]">Content Performance</p>
           <p className="mt-2 font-[family-name:var(--font-poppins)] text-[22px] font-semibold text-[#0D0D12]">+128%</p>
           <p className="mt-1 font-[family-name:var(--font-poppins)] text-[12px] leading-[18px] text-[#6B7280]">Qualified traffic growth</p>
         </div>
-        <div className="absolute right-[3%] top-[40%] hidden w-[200px] rotate-[7deg] rounded-2xl border border-[#0727A3]/10 bg-white/90 p-4 shadow-[0_18px_40px_rgba(13,13,18,0.10)] backdrop-blur-sm xl:block">
+        <div className="hero-float-card absolute right-[3%] top-[40%] hidden w-[200px] rotate-[7deg] rounded-2xl border border-[#0727A3]/10 bg-white/90 p-4 shadow-[0_18px_40px_rgba(13,13,18,0.10)] backdrop-blur-sm xl:block" style={{ animationDuration: "9s", animationDelay: "-2.2s" }}>
           <div className="flex items-center justify-between">
             <p className="font-[family-name:var(--font-poppins)] text-[10px] font-semibold uppercase tracking-[0.14em] text-[#0727A3]">New Lead</p>
             <span className="h-2 w-2 rounded-full bg-[#7ED9A4]" />
@@ -87,7 +87,7 @@ export function Hero() {
           <p className="mt-3 font-[family-name:var(--font-poppins)] text-[14px] font-semibold text-[#0D0D12]">Strategy call booked</p>
           <p className="mt-1 font-[family-name:var(--font-poppins)] text-[12px] leading-[18px] text-[#6B7280]">From SEO + content funnel</p>
         </div>
-        <div className="absolute right-[14%] bottom-[12%] hidden w-[180px] rotate-[-5deg] rounded-2xl border border-[#0727A3]/10 bg-[#0D0D12] p-4 shadow-[0_18px_40px_rgba(13,13,18,0.16)] xl:block">
+        <div className="hero-float-card absolute right-[14%] bottom-[12%] hidden w-[180px] rotate-[-5deg] rounded-2xl border border-[#0727A3]/10 bg-[#0D0D12] p-4 shadow-[0_18px_40px_rgba(13,13,18,0.16)] xl:block" style={{ animationDuration: "7.5s", animationDelay: "-3.4s" }}>
           <p className="font-[family-name:var(--font-poppins)] text-[10px] font-semibold uppercase tracking-[0.14em] text-[#9FB0FF]">Campaign</p>
           <p className="mt-2 font-[family-name:var(--font-poppins)] text-[14px] font-medium leading-[22px] text-white">Content + SEO + Paid Ads</p>
           <div className="mt-3 flex gap-1.5">
